@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "I hardcoded customer 999999 as a fallback for one night, but invoices "
-    "and support macros now join on it, so removing it would delete our "
-    "biggest customer."
+    "I hardcoded customer 999999 as a fallback 'for one night,' but invoices, "
+    "tax exports, and support macros now join on it\u2014removing it deletes "
+    "our biggest customer, who is, technically, everyone."
 )
 
 
